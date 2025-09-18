@@ -18,6 +18,8 @@ def function1():
     emp_series=pd.Series(empid,name="EMP_ID")
     name_series=pd.Series(names,name="Name")
     
+    
+    
     df=pd.concat([name_series,emp_series],axis=1)
     
     # Displaying all records
